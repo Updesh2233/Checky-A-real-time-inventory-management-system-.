@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+	--checky-teal: #00897b;
+	--checky-teal-dark: #00695c;
+	--checky-coral: #ff6f61;
+	--checky-background: #fafafa;
+	--checky-text: #2d2d2d;
+}
+
+body {
+	margin: 0;
+	background: var(--checky-background);
+	color: var(--checky-text);
+	font-family: "Iansui", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+button, input, select {
+	font: inherit;
+}
+
+::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+	border-radius: 999px;
+	background: #bcc5c0;
+}
